@@ -1,0 +1,13 @@
+---
+layout: page
+title: "About"
+description: "关于我"
+header-img: "img/home-bg.jpg"
+header-mask: 0.3
+---
+
+<!-- Chinese Version -->
+<div class="zh post-container">
+    {% capture about_zh %}{% include about/zh.md %}{% endcapture %}
+    {{ about_zh | markdownify }}
+</div>
