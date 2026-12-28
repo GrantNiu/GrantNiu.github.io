@@ -1,10 +1,10 @@
 # Site settings
 title: GrantNiu
-SEOTitle: GrantNiu · 个人博客
+SEOTitle: GrantNiu · 飞行日志
 header-img: img/home-bg.jpg
 email: 
-description: "个人博客 · 写点技术、硬件与生活的笔记"
-keyword: "GrantNiu, 个人博客, GitHub Pages, 硬件, 嵌入式, 技术笔记"
+description: "一个飞机迷的飞行日志：拍机、机型与路上的天空"
+keyword: "GrantNiu, 飞机迷, 拍机, 航空, 机型, 飞行日志, GitHub Pages"
 url: "https://grantniu.github.io"
 baseurl: "" # for example, '/blog' if your blog hosted on 'host/blog'
 
@@ -84,5 +84,5 @@ netease_comment: false
 
 # Sidebar settings
 sidebar: true # whether or not using Sidebar.
-sidebar-about-description: "写点技术、硬件与生活的笔记"
+sidebar-about-description: "一个飞机迷，抬头看天，顺手记几笔"
 sidebar-avatar: https://github.com/GrantNiu.png
